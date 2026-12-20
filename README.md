@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Beatriz%20Alexandrino&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Estudante%20de%20Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o%20%7C%20UNIFG&descAlignY=58&descSize=16" alt="Faixa colorida com o nome Beatriz Alexandrino" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD1DC,50:FFACC7,100:F9C5D5&height=180&section=header&text=Beatriz%20Alexandrino&fontSize=42&fontColor=7A3B4F&animation=fadeIn&fontAlignY=38&desc=Estudante%20de%20Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o%20%7C%20UNIFG&descAlignY=58&descSize=16" alt="Faixa em rosa pastel com o nome Beatriz Alexandrino" width="100%" />
 
 # Olá, eu sou Beatriz Alexandrino 👋
 
 ### Estudante de Ciência da Computação na UNIFG, em Recife, PE — buscando estágio em tecnologia
 
 <a href="mailto:ohbeatriz2000@gmail.com">
-  <img src="https://img.shields.io/badge/E--mail-ohbeatriz2000%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail: ohbeatriz2000@gmail.com" />
+  <img src="https://img.shields.io/badge/E--mail-ohbeatriz2000%40gmail.com-FF8FAB?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail: ohbeatriz2000@gmail.com" />
 </a>
 
 </div>
@@ -48,6 +48,6 @@ Também trabalhei com suporte ao cliente em produto digital, o que fortaleceu mi
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" alt="Faixa colorida de rodapé" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD1DC,50:FFACC7,100:F9C5D5&height=100&section=footer" alt="Faixa em rosa pastel de rodapé" width="100%" />
 
 </div>
