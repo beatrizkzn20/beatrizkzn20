@@ -35,8 +35,9 @@ Também trabalhei com suporte ao cliente em produto digital, o que fortaleceu mi
 
 ## 🚀 Projetos em destaque
 
-- **HopeBridge** — plataforma de doações e conexão com ONGs. Projeto acadêmico em grupo, com minha atuação na documentação técnica.
-- **ParkFlow** — sistema de navegação e localização de veículos em estacionamentos. Projeto acadêmico em grupo, com minha atuação na documentação técnica.
+- **[HopeBridge](https://github.com/beatrizkzn20/HopeBridge)** — plataforma de doações e conexão com ONGs. Projeto acadêmico em grupo, feito por Beatriz junto com Bruno e Eduardo.
+- **[ParkFlow](https://github.com/beatrizkzn20/ParkFlow)** — sistema de navegação e localização de veículos em estacionamentos. Projeto acadêmico em grupo, feito por Beatriz junto com Bruno e Eduardo.
+- **[Portfólio](https://beatrizkzn20.github.io/portfolio/)** — meu portfólio pessoal publicado no GitHub Pages.
 
 <div align="center">
 
