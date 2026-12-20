@@ -1,16 +1,22 @@
-## Hi there 👋
+# Olá, eu sou Beatriz Alexandrino
 
-<!--
-**beatrizkzn20/beatrizkzn20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Ciência da Computação na UNIFG, em Olinda/Recife, buscando estágio em tecnologia.
 
-Here are some ideas to get you started:
+Tenho interesse em desenvolvimento de software, especialmente JavaScript, e experiência acadêmica com documentação técnica, levantamento de requisitos e modelagem UML em projetos em grupo. Também trabalhei com suporte ao cliente em produto digital, o que fortaleceu minha comunicação e minha capacidade de resolver problemas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias e conhecimentos
+
+- JavaScript, Python e C
+- Documentação técnica e engenharia de requisitos
+- Modelagem UML, definição de escopo e rastreabilidade
+- Git e Kanban
+- Noções de SQLite e arquitetura de software em camadas
+
+## Projetos em destaque
+
+- **HopeBridge** — plataforma de doações e conexão com ONGs. Projeto acadêmico em grupo, com minha atuação na documentação técnica.
+- **ParkFlow** — sistema de navegação e localização de veículos em estacionamentos. Projeto acadêmico em grupo, com minha atuação na documentação técnica.
+
+## Contato
+
+- E-mail: ohbeatriz2000@gmail.com
