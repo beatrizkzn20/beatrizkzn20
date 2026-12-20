@@ -6,10 +6,6 @@
 
 ### Estudante de Ciência da Computação na UNIFG, em Recife, PE — buscando estágio em tecnologia
 
-<a href="mailto:ohbeatriz2000@gmail.com">
-  <img src="https://img.shields.io/badge/E--mail-ohbeatriz2000%40gmail.com-FF8FAB?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail: ohbeatriz2000@gmail.com" />
-</a>
-
 </div>
 
 ---
@@ -41,10 +37,6 @@ Também trabalhei com suporte ao cliente em produto digital, o que fortaleceu mi
 
 - **HopeBridge** — plataforma de doações e conexão com ONGs. Projeto acadêmico em grupo, com minha atuação na documentação técnica.
 - **ParkFlow** — sistema de navegação e localização de veículos em estacionamentos. Projeto acadêmico em grupo, com minha atuação na documentação técnica.
-
-## 📫 Contato
-
-- E-mail: [ohbeatriz2000@gmail.com](mailto:ohbeatriz2000@gmail.com)
 
 <div align="center">
 
